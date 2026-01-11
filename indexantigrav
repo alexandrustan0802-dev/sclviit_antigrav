@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Școala de Mâine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Școala de Mâine</h1>
+    <p>O viziune pentru educația viitorului</p>
+  </header>
+
+  <nav>
+    <a href="#rol">Rol</a>
+    <a href="#discipline">Discipline</a>
+    <a href="#valori">Valori</a>
+    <a href="#concluzie">Concluzie</a>
+  </nav>
+
+  <section id="rol">
+    <h2>Rolul Școlii</h2>
+    <p>Școala viitorului pregătește elevii pentru viață, nu doar pentru examene.</p>
+  </section>
+
+  <section id="discipline">
+    <h2>Disciplinele Școlii</h2>
+    <ul>
+      <li><strong>Obligatorii:</strong> Matematică, Limba maternă, Limba engleză</li>
+      <li><strong>Opționale:</strong> Grupa ECHIPĂ și Grupa SOLO</li>
+    </ul>
+  </section>
+
+  <section id="valori">
+    <h2>Valorile Promovate</h2>
+    <p>Sinceritate, responsabilitate, colaborare.</p>
+  </section>
+
+  <section id="concluzie">
+    <h2>Concluzie</h2>
+    <p>Școala de mâine oferă libertate, echilibru și pregătire reală pentru viață.</p>
+  </section>
+
+  <footer>
+    <p>Proiect realizat de elevi</p>
+  </footer>
+
+</body>
+
+</html>
